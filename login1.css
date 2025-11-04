@@ -1,0 +1,147 @@
+html {
+    height: 100%;
+  }
+  
+  video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+  }
+
+  .login-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    padding: 40px;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.16);
+    box-sizing: border-box;
+    box-shadow: 0 13px 13px rgba(255, 255, 255, 0.842);
+    border-radius: 30px;
+  }
+
+  h2{
+    font-size: 35px;
+    
+  }
+
+  .login-box h2 {
+    margin: 0 0 30px;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+  }
+  
+  .login-box .user-box {
+    position: relative;
+  }
+  
+  .login-box .user-box input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 30px;
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    background: transparent;
+  }
+  .login-box .user-box label {
+    position: absolute;
+    top:0;
+    left: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #fff;
+    pointer-events: none;
+    transition: .5s;
+  }
+  
+  .login-box .user-box input:focus ~ label,
+  .login-box .user-box input:valid ~ label {
+    top: -20px;
+    left: 0;
+    color: #f78903;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  
+  .login-box form a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    color: #03e9f4;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    overflow: hidden;
+    transition: .5s;
+    margin-top: 40px;
+    letter-spacing: 4px
+  }
+
+  button {
+    position: relative;
+    padding: 10px 20px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    border-radius: 15px;
+    border: 2px solid #ffffff;
+    background: none;
+    color: #ffffff;
+    cursor: pointer;
+    outline: none;
+    transition: 200ms;
+  }
+
+  .btn-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+
+  i {
+    position: absolute;
+    color: transparent;
+    transition: 200ms;
+  }
+  button:focus {
+    color: transparent;
+    outline: none;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    padding: 25px 25px;
+    border-left: 2px solid #f78903;
+    animation: spin 2s 500ms forwards;
+  }
+  button:focus i {
+    animation: check 300ms 2250ms forwards;
+  }
+  
+  @keyframes spin {
+    80% {
+      border: 2px solid transparent;
+      border-left: 2px solid #f78903;
+    }
+    100% {
+      transform: rotate(720deg);
+      border: 2px solid #f78903;
+    }
+  }
+  
+  @keyframes check {
+    to {
+      color: #f78903;
+    }
+  }
+  

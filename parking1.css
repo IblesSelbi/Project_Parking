@@ -1,0 +1,113 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.banner {
+    width: 100%;
+    height: 100vh;
+    position: relative; /* Agar navbar dan form bisa berada di atas gambar */
+}
+
+.fullscreen-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1; /* Agar gambar berada di belakang semua elemen lainnya */
+}
+
+.navbar {
+    width: 100%;
+    padding: 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute; /* Navbar berada di atas gambar */
+    top: 0;
+    left: 0;
+    z-index: 2; /* Navbar tetap di depan gambar */
+}
+
+.navbar img {
+    width: 250px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.navbar ul li {
+    margin: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.6); /* Hover effect */
+    transition: 0.5s;
+}
+
+.form-container {
+    position: absolute;
+    top: 50%; /* Memposisikan form di tengah vertikal */
+    left: 50%; /* Memposisikan form di tengah horizontal */
+    transform: translate(-50%, -50%); /* Menyempurnakan posisi form supaya tepat di tengah */
+    width: 80%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: rgba(134, 133, 133, 0.453); /* Background transparan agar tetap terlihat dengan gambar */
+    border-radius: 15px;
+    z-index: 1; /* Menjamin form berada di depan gambar dan di bawah navbar */
+    color: white;
+}
+
+.form-container label {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.form-container input, .form-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.form-container button {
+    width: 150px;
+    height: 50px;
+    padding: 12px;
+    background-color: #000000a9;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.form-container button:hover {
+    background-color: #0000005b;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+}

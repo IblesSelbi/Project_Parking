@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  min-height: 100vh; /* Pastikan body minimal setinggi viewport */
+  background-color: #DCF2F1; /* Warna background full */
+}
+
+.header {
+  background-color: #0F1035;
+  color: white;
+  padding: 20px;
+  box-shadow: 0px 4px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+img {
+  height: 60px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #0F1035;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  #menu-toggle:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .nav-menu li {
+    margin: 10px 0;
+    text-align: center;
+  }
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  margin-right: 25px;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #fefefe;
+  text-transform: uppercase;
+  color: #fefefe;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+a::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% - 12px);
+  background-color: #0F1035;
+  transition: 0.3s ease-in-out;
+  transform: scaleY(1);
+}
+
+a:hover::before {
+  transform: scaleY(0);
+}
+
+a::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: -2px;
+  height: calc(100% + 4px);
+  width: calc(100% - 12px);
+  background-color: #0F1035;
+  transition: 0.3s ease-in-out;
+  transform: scaleX(1);
+  transition-delay: 0.5s;
+}
+
+a:hover::after {
+  transform: scaleX(0);
+}
+
+a span {
+  position: relative;
+  z-index: 3;
+}
+
+button {
+  background-color: transparent;
+  text-decoration: none;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.main {
+  flex: 1; /* Konten utama mengambil seluruh ruang kosong */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #DCF2F1;
+}
+
+.content {
+  flex-grow: 1; /* Memaksa konten agar mengisi ruang yang tersedia */
+  padding: 20px;
+}
+
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  width: 100%;
+  margin-top: auto; /* Pastikan footer tetap di bagian bawah */
+
+  
+}
+
+form{
+  width: 500px;
+  display: flex;
+  
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+  <link rel="stylesheet" href="home1.css">
+  <link rel="stylesheet" href="parking1.css">
+</head>
+<body>
+    <div class="banner">
+        <img src="asset/pexels-brett-sayles-1756957.jpg" alt="parking" class="fullscreen-image" />
+        <div class="navbar">
+            <a href="home.html">
+                <img src="asset/parking alvaca1.png" alt="logo">
+            </a>
+                <ul>
+                <li><a href="login.php">Login</a></li>
+                <li><a href="parking.html">Parking</a></li>
+                <li><a href="transaksi.php">Transaksi</a></li>
+                <li><a href="#">Laporan</a></li>
+            </ul>
+        </div>
+    
+        <!-- Form Input Kendaraan -->
+        <div class="form-container">
+            <form action="proses_parking.php" method="POST">
+                <h2>Data Kendaraan</h2>
+
+                <!-- Input Plat Nomor -->
+                <label for="platNomor">Plat Nomor:</label>
+                <input type="text" id="platNomor" name="plat_no" placeholder="Masukkan Plat Nomor" required>
+
+                <!-- Select Jenis Kendaraan -->
+                <label for="jenisKendaraan">Jenis Kendaraan:</label>
+                <select id="jenisKendaraan" name="jenis_kendaraan" required>
+                  <option value="mobil">Mobil</option>
+                  <option value="motor">Motor</option>
+                </select>
+
+                <!-- Input Tanggal Masuk -->
+                <label for="tanggalMasuk">Tanggal Masuk:</label>
+                <input type="datetime-local" id="tanggalMasuk" name="tanggal_masuk" required>
+
+                <!-- Submit Button -->
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
